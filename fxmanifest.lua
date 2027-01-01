@@ -3,6 +3,7 @@ game 'gta5'
 lua54 'yes'
 
 name 'pvp-gasmask-smoke'
+author 'openlewa'
 description 'Gas masks ignore the smoke-grenade overlay'
 version '1.0.0'
 
