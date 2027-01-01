@@ -3,7 +3,7 @@ game 'gta5'
 lua54 'yes'
 
 name 'pvp-gasmask-smoke'
-author 'openlewa (based on CombatTweaksNG ideas by KingMickeyMe)'
+author 'cpast (GTA Combat Tweaks), iammrmikeman (Enhanced port), KingMickeyMe (CombatTweaksNG)'
 description 'Gas masks ignore the smoke-grenade overlay'
 version '1.0.0'
 
